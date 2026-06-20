@@ -1,0 +1,241 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ✅ ORIC Theme Base Styles */
+@layer base {
+  body {
+    @apply bg-oric-gray font-oric text-oric-dark-gray;
+  }
+}
+
+/* ✅ ORIC Component Styles */
+@layer components {
+  .oric-header {
+    @apply bg-oric-navy text-white shadow-lg;
+  }
+  
+  .oric-nav-link {
+    @apply text-white hover:text-oric-gold transition-colors duration-300 px-3 py-2 rounded-lg hover:bg-white/10;
+  }
+  
+  .oric-nav-link-active {
+    @apply text-oric-gold border-b-2 border-oric-gold;
+  }
+
+  .oric-btn-primary {
+    @apply bg-oric-royal text-white px-6 py-2.5 rounded-oric hover:bg-oric-blue transition-all duration-300 font-medium shadow-oric-hover;
+  }
+  
+  .oric-btn-gold {
+    @apply bg-oric-gold text-oric-navy px-6 py-2.5 rounded-oric hover:bg-oric-dark-gold transition-all duration-300 font-medium shadow-oric-gold hover:scale-105;
+  }
+  
+  .oric-btn-outline {
+    @apply border-2 border-oric-royal text-oric-royal px-6 py-2.5 rounded-oric hover:bg-oric-royal hover:text-white transition-all duration-300 font-medium;
+  }
+
+  .oric-card {
+    @apply bg-white rounded-oric shadow-oric border-l-4 border-oric-royal hover:shadow-oric-lg hover:translate-y-[-4px] transition-all duration-300;
+  }
+  
+  .oric-card-gold {
+    @apply bg-white rounded-oric shadow-oric border-l-4 border-oric-gold hover:shadow-oric-lg hover:translate-y-[-4px] transition-all duration-300;
+  }
+  
+  .oric-card-navy {
+    @apply bg-oric-navy text-white rounded-oric shadow-oric hover:shadow-oric-lg hover:translate-y-[-4px] transition-all duration-300;
+  }
+
+  .oric-input {
+    @apply w-full px-4 py-2.5 border border-gray-300 rounded-oric-sm focus:ring-2 focus:ring-oric-royal focus:border-oric-royal outline-none transition-all duration-300;
+  }
+  
+  .oric-input-error {
+    @apply border-oric-danger focus:ring-oric-danger focus:border-oric-danger;
+  }
+  
+  .oric-input-success {
+    @apply border-oric-success focus:ring-oric-success focus:border-oric-success;
+  }
+
+  .oric-badge {
+    @apply inline-block px-3 py-1 text-xs font-semibold rounded-full;
+  }
+  
+  .oric-badge-blue {
+    @apply bg-oric-light-blue text-oric-navy;
+  }
+  
+  .oric-badge-gold {
+    @apply bg-oric-gold/20 text-oric-dark-gold;
+  }
+  
+  .oric-badge-green {
+    @apply bg-green-100 text-green-700;
+  }
+  
+  .oric-badge-red {
+    @apply bg-red-100 text-red-700;
+  }
+
+  .oric-section {
+    @apply py-12 px-4 md:py-16 md:px-6;
+  }
+  
+  .oric-section-white {
+    @apply bg-white;
+  }
+  
+  .oric-section-gray {
+    @apply bg-oric-gray;
+  }
+  
+  .oric-section-navy {
+    @apply bg-oric-navy text-white;
+  }
+
+  .oric-hero {
+    @apply bg-oric-hero text-white py-16 px-4 md:py-24 md:px-6 rounded-oric-lg;
+  }
+  
+  .oric-hero-title {
+    @apply text-3xl md:text-5xl font-bold mb-4;
+  }
+  
+  .oric-hero-subtitle {
+    @apply text-lg md:text-xl text-oric-light-blue max-w-2xl mx-auto;
+  }
+
+  .oric-stat {
+    @apply text-center;
+  }
+  
+  .oric-stat-number {
+    @apply text-3xl md:text-4xl font-bold text-oric-gold;
+  }
+  
+  .oric-stat-label {
+    @apply text-sm text-gray-500 mt-1;
+  }
+
+  .oric-footer {
+    @apply bg-oric-dark-navy text-white py-8 px-4 md:py-12 md:px-6;
+  }
+  
+  .oric-footer-link {
+    @apply text-oric-light-blue hover:text-oric-gold transition-colors duration-300;
+  }
+  
+  .oric-social-icon {
+    @apply text-oric-gold hover:text-oric-dark-gold hover:scale-110 transition-all duration-300;
+  }
+
+  .oric-gradient-text {
+    @apply bg-gradient-to-r from-oric-gold to-oric-royal bg-clip-text text-transparent;
+  }
+}
+
+/* ✅ ANIMATIONS - YAHAN ADD KARO */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(-100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    transform: scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* ✅ Animation Classes */
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.animate-slideIn {
+  animation: slideIn 0.3s ease-in-out;
+}
+
+.animate-pulse-slow {
+  animation: pulse 2s ease-in-out infinite;
+}
+
+.animate-scaleIn {
+  animation: scaleIn 0.3s ease-in-out;
+}
+
+/* ✅ Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-oric-gray rounded;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-oric-royal rounded hover:bg-oric-blue transition-colors;
+}
+
+/* ✅ ORIC Color Variables */
+:root {
+  --oric-navy: #0A2463;
+  --oric-dark-navy: #061B4A;
+  --oric-blue: #1E3A8A;
+  --oric-royal: #2563EB;
+  --oric-light-blue: #DBEAFE;
+  --oric-gold: #F59E0B;
+  --oric-dark-gold: #D97706;
+  --oric-success: #10B981;
+  --oric-danger: #EF4444;
+  --oric-warning: #F97316;
+  --oric-gray: #F3F4F6;
+  --oric-dark-gray: #1F2937;
+  --oric-text: #4B5563;
+}
+
+/* ✅ Responsive Fixes */
+@media (max-width: 640px) {
+  .oric-hero-title {
+    @apply text-2xl;
+  }
+  .oric-hero-subtitle {
+    @apply text-base;
+  }
+}
+
+/* ✅ Loading Spinner */
+.oric-spinner {
+  @apply w-8 h-8 border-4 border-oric-light-blue border-t-oric-royal rounded-full animate-spin;
+}
